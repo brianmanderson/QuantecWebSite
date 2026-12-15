@@ -4,7 +4,8 @@ Status: **published, and since extended to the whole table.** The site owner rul
 to publish these on `/quantec/`. The pilot's 14 rows went live first; the same protocol was then
 run over the rest of Table 1, and all **18 organ entries / 62 dose rows** are now in the
 "Dose/volume/outcome data" section of that page, with the four governing footnotes reproduced
-verbatim and each table attributed to its source page. This document remains the transcription
+(adapted in one word since 2026-09-03 — see "limits is published as correlates" below) and each
+table attributed to its source page. This document remains the transcription
 record and the verification evidence behind them — the sections below are in the order the work
 was done, so the pilot's three organs come first and the extensions follow.
 
@@ -467,7 +468,7 @@ transcription error.
 ### The modern-IMRT caveat is now stated only where a source says it
 
 Table 1's `*` footnote ("They largely do not reflect modern IMRT") is a blanket statement across
-every organ in the table. It remains quoted verbatim in the box above the tables, which is
+every organ in the table. It remains quoted in the box above the tables, which is
 where a blanket statement belongs.
 
 Beside the individual tables it appears **only for lung**, because only the lung review makes the
@@ -491,6 +492,25 @@ endpoint symptomatic pneumonitis"), and cells identical across a contiguous grou
 The Rate column is deliberately **never** merged — spinal cord rows 4 and 5 are both 1%, but
 that is a coincidence between two different techniques, and merging them would assert a grouping
 the source does not make.
+
+### "limits" is published as "correlates" — owner's edit, 2026-09-03; verbatim claim dropped 2026-12-15
+
+The owner changed "limits" to "correlates" in four places on `/quantec/` (commit `9f5306f`,
+2026-09-03): footnote \* above the tables, the bladder RTOG 0415 Notes cell, the bladder
+provenance line, and the Respiratory card's "Mean lung dose" bullet. **The source says "limits"**
+— footnote \* on S18 reads "check the applicability of these limits", and the transcription above
+keeps that.
+
+An independent review on 2026-12-15 flagged the footnote, because the page still called the
+footnotes "reproduced verbatim". The owner ruled the same day to **keep "correlates" and drop the
+verbatim claim**: the box now says the footnotes are "adapted from the QUANTEC authors' own", and
+the intro says the caveats are "restated". So:
+
+- Do not restore "limits" in any of the four places; "correlates" is the owner's wording.
+- Do not reinstate "verbatim" in the page's description of the footnotes while they differ from
+  S18.
+- The bladder Notes cell had been listed as out of bounds in
+  [edits-2026-08-31.md](edits-2026-08-31.md); the owner's own later edit supersedes that.
 
 ## Verification record
 
@@ -553,7 +573,8 @@ What shipped as a result:
   from every organ card above them. (The pilot shipped three tables reached from the CNS,
   Cardiovascular and Respiratory cards; all 18 are now published and all six cards route to
   them.)
-- The QUANTEC footnotes are reproduced verbatim above the tables, including "Clinicians are
+- The QUANTEC footnotes are reproduced above the tables (verbatim until the owner's 2026-09-03
+  "limits" → "correlates" edit; see the section on it above), including "Clinicians are
   strongly advised to use the individual QUANTEC articles" and "They largely do not reflect
   modern IMRT".
 - Each table carries its source page and a link to the organ review.

@@ -29,7 +29,7 @@ the constraint, deliberately, so clinicians planned from the paper rather than o
 
 **The owner reversed that on 2026-08-03.** All 18 organ entries of Table 1 of the QUANTEC summary
 paper — 62 dose rows — are now transcribed into `/quantec/#data`. They carry that table's four
-governing footnotes verbatim, and every table cites the page its rows came from and links its
+governing footnotes (adapted: the owner's "limits" → "correlates", recorded in the doc below), and every table cites the page its rows came from and links its
 organ review. The organ cards above the tables still route to the papers; the tables are an
 addition to that routing, not a replacement for it. The transcription record and verification
 evidence are in
