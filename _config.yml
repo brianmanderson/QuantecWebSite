@@ -40,6 +40,7 @@ exclude:
   - node_modules
   - vendor
   - docs
+  - guidance_documents
   - "*.docx"
 
 # Default settings

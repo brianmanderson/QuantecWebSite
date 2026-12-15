@@ -99,8 +99,10 @@ public URL. The expected tree is `index.html`; `about/`, `quantec/`, `publicatio
 `assets/images`, `assets/documents`; and `CNAME`, `feed.xml`, `robots.txt`, `sitemap.xml`.
 
 `assets/documents/` holds the QUANTEC 2 site-specific report template PDF linked from
-`/quantec-2/#report-template`. It is published deliberately — the owner authorised it on
-2026-09-02 — and is not a stray file. The `docs/papers/` journal PDFs are a different matter and
+`/quantec-2/#report-template` (`quantec-2-structure-report-2026-12-15.pdf`, which replaced the
+2026-08-25 version on 2026-12-15). It is published deliberately — the owner authorised it — and
+is not a stray file. Its Word original lives in the git-ignored, build-excluded
+`guidance_documents/` folder; that folder must never appear in `_site/`. The `docs/papers/` journal PDFs are a different matter and
 stay out of git entirely; see `.gitignore`.
 
 `resources/` is a deliberate redirect stub, not a page — `/resources/` was the QUANTEC page
