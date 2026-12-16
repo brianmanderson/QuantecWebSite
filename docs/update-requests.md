@@ -26,7 +26,7 @@ stays visible, but the ruling stands.
 | # | Point | Ruling |
 |---|---|---|
 | 1 | Inferred panel mapping | **Confirmed correct.** The order-based mapping is what was intended. Closed. |
-| 2 | Respiratory reworded | **Reverted.** Original four bullets restored verbatim — then bullet 1 amended by the owner on 2026-08-03, see below. |
+| 2 | Respiratory reworded | **Reverted.** Original four bullets restored verbatim — then bullet 1 amended by the owner on 2026-08-03, see below, and bullet 2 ("Mean lung dose limits" → "correlates") on 2026-09-03, see `constraints-pilot-lung-heart-cord.md`. |
 | 2b | Gastrointestinal reworded | **Reverted.** Original four bullets restored, plus the two requested additions. |
 | 3 | Three QUANTEC-named destinations | **Constraints tab relabelled.** Nav now reads "Constraints"; the URL stays `/quantec/`. |
 | 4 | Added sixth panel | **Kept** (Genitourinary and Pelvis). |
