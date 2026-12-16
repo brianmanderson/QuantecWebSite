@@ -15,6 +15,10 @@ vendor/bundle/
 # out of git; their content and images are already converted under docs/.
 *.docx
 
+# Working-group guidance documents (Word originals). Local only: what the site publishes from
+# them is a PDF export under assets/documents/, made deliberately and credited in CREDITS.md.
+guidance_documents/
+
 # Downloaded papers. Copyrighted journal PDFs — they stay on disk for local reference and must
 # never reach the public repository. docs/ itself IS tracked (the markdown briefs live there);
 # only this subfolder is ignored.
